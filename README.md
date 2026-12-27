@@ -28,3 +28,8 @@ The two sides are not identical. Kalshi settles on the rate level, while Polymar
 
 ## Tools
 Python, built with help from Claude (AI).
+
+Early results
+
+In checks over about 45 minutes on December 27, both Fed pairs lost money after estimated fees: $1.29 (50+ hike) and $3.99 (any hike) per 100 sets. Prices for these pairs did not produce a profitable gap. This is a very short sample.
+![Chart](chart.png)
